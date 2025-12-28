@@ -1,0 +1,26 @@
+# --- Python & Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environments (Poetry) ---
+.venv/
+venv/
+env/
+
+# --- IDE Settings (PyCharm & VSCode) ---
+.idea/
+.vscode/
+*.swp
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+dataset/
+
+results.json
+
+debug_processed.jpg
